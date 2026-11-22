@@ -119,3 +119,10 @@ Analytics
 - [QuickSight](./quicksight/quicksight.md)
 - [Kinesis](./kinesis/kinesis.md)
 - [MSK](./msk/msk.md)
+
+[Compute](./compute/compute.md)
+[Database](./database/database.md)
+
+Developer Tools
+
+- [CDK](./cdk/cdk.md)
