@@ -101,3 +101,21 @@ Optimization
 - [IAM](./iam/iam.md)
 - [Control Tower](./control_tower/control_tower.md)
 - [KMS](./kms/kms.md)
+- [Macie](./macie/macie.md)
+- [Secrets Manager](./secret_mgr/secret_mgr.md)
+- [Cognito](./cognito/cognito.md)
+- [Web Application Firewall](./waf/waf.md)
+
+---
+
+Core services
+
+- [VPC](./vpc/vpc.md)
+
+Analytics
+
+- [Athena](./athena/athena.md)
+- [EMR](./emr/emr.md)
+- [QuickSight](./quicksight/quicksight.md)
+- [Kinesis](./kinesis/kinesis.md)
+- [MSK](./msk/msk.md)
