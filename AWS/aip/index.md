@@ -82,6 +82,7 @@ Optimization
 - [EventBridge](./eventbridge/eventbridge.md)
 - [SQS](./sqs/sqs.md)
 - [SNS](./sns/sns.md)
+- [Auto Scaling](./scale/scale.md)
 
 ---
 
@@ -91,6 +92,8 @@ Optimization
 - [CloudTrail](./cloudtrail/cloudtrail.md)
 - [X-Ray](./x_ray/x_ray.md)
 - [Lake Formation](./lake_formation/lake_formation.md)
+- [Amazon Managed Grafana](./amg/amg.md)
+- [Systems Manager](./ssm/ssm.md)
 
 ---
 
@@ -123,6 +126,7 @@ Analytics
 [Compute](./compute/compute.md)
 [Database](./database/database.md)
 
-Developer Tools
-
-- [CDK](./cdk/cdk.md)
+[Developer Tools](./dev_tool/dev_tool.md)
+[Machine Learning](./ml/ml.md)
+[Cost](./cost/cost.md)
+[Data Transfer](./data_transfer/data_transfer.md)
