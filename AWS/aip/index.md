@@ -130,3 +130,9 @@ Analytics
 [Machine Learning](./ml/ml.md)
 [Cost](./cost/cost.md)
 [Data Transfer](./data_transfer/data_transfer.md)
+[Network](./network/network.md)
+[Storage](./storage/storage.md)
+
+---
+
+[GenAI Architectural Decisions](./decision/decision.md)
