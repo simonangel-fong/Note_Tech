@@ -11,7 +11,7 @@
 
 - **How It Works**
   - **Modality Encoders**:
-    - **Specialized** sub-models (like a vision encoder for images or audio processors) **convert** non-text data into **numerical representations** called `embeddings`.
+    - **Specialized sub-models** (like a vision encoder for images or audio processors) **convert** non-text data into **numerical representations** called `embeddings`.
   - **Connectors / Projectors**:
     - Adapter layers **translate or align** those `non-text embeddings` so the core language model can interpret them just like words or tokens.
   - **Shared Vector Space / Backbone LLM**:

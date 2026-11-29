@@ -1,8 +1,8 @@
-# AIP: Storage
+# Storage
 
 [Back](../index.md)
 
-- [AIP: Storage](#aip-storage)
+- [Storage](#storage)
   - [EBS](#ebs)
     - [EBS Volume](#ebs-volume)
   - [EFS](#efs)

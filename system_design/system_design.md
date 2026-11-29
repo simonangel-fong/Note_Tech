@@ -35,6 +35,8 @@
   - [Design Youtube](./youtube/youtube.md)
   - [Design web crawler](./crawler/crawler.md)
   - [Design Google Map](./gmap/gmap.md)
+  - [Design Uber](./uber/uber.md)
+  - [Design ticket booking system](./booking/booking.md)
 
 ---
 

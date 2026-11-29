@@ -55,7 +55,7 @@
     - InvokeAgent, Retrieve, RetrieveAndGenerate
 
 - Converse API
-  - Unified API for models that **support smessages**
+  - Unified API for models that **support messages**
   - Specify the **prompt** in the messages field (or an ARN to prompt management)
   - Specify a **modelId**
   - Optionally:
@@ -98,7 +98,8 @@
   - agentic AI:
     - `toolConfig`: set of tools
     - `guardrail`
-- ***
+
+---
 
 ## Fine-tuning in Bedrock: “Custom Models”
 

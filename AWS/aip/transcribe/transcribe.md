@@ -29,7 +29,7 @@
   - **Add** specific words, phrases, domain-specific terms
   - Good for **brand** names, acronyms…
   - Increase recognition of a new word by **providing hints** (such as pronunciation..)
-- **Custom Language Models** (for context)
+- **Custom Language Models** (**for context**)
   - **Train** Transcribe model **on your own domain-specific text data**
   - Good for transcribing **large volumes of domain-specific** speech
   - **Learn the context** associated with a given word

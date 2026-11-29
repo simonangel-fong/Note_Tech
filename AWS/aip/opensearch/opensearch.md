@@ -83,7 +83,7 @@
 
 - `Amazon OpenSearch` (formerly named `ElasticSearch`)
   - a fully managed cloud service on Amazon Web Services (AWS) that allows to easily deploy, secure, and scale **search and analytics workloads**.
-  - **can** be serverless
+  - **can** be **serverless**
 
   - A search engine
   - An analysis tool

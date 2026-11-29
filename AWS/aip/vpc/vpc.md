@@ -1,8 +1,8 @@
-# AIP: VPC
+# AWS: Network - VPC
 
 [Back](../index.md)
 
-- [AIP: VPC](#aip-vpc)
+- [AWS: Network - VPC](#aws-network---vpc)
   - [Subnets](#subnets)
   - [Internet Gateway \& NAT Gateways](#internet-gateway--nat-gateways)
   - [Network ACL \& Security Groups](#network-acl--security-groups)

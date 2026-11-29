@@ -1,8 +1,8 @@
-# AIP: Databases
+# AWS: Databases
 
 [Back](../index.md)
 
-- [AIP: Databases](#aip-databases)
+- [AWS: Databases](#aws-databases)
   - [SQL Databases](#sql-databases)
   - [DocumentDB](#documentdb)
   - [ElastiCache Overview](#elasticache-overview)

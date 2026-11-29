@@ -58,7 +58,7 @@
 ## Runtime
 
 - `Agent Runtime`:
-  - A **serverless environment** with **session isolation** and microVM **sandboxes** that supports workloads lasting anywhere from a fraction of a second **up to 8 hours**.
+  - A **serverless environment** with **session isolation** and `microVM` **sandboxes** that supports workloads lasting anywhere from a fraction of a second **up to 8 hours**.
 
 - `Serverless` endpoints
 - **Deploy** your agent to `ECR`, enhanced with AgentCore capabilities
@@ -131,6 +131,10 @@
   - **who** can do **what** under **what conditions**
 - Evaluated outside of the agent’s code
 
+![agentcore_policy](./img/agentcore_policy.png)
+
+---
+
 ### Policy Enforcement
 
 - **Deny by default**
@@ -160,8 +164,6 @@
   - Built-in support for Google, GitHub, Slack, Salesforce, Atlassian
 - There is a lot of depth to this, but you probably don’t need it right away
   - Refer to https://docs.aws.amazon.com/bedrockagentcore/latest/devguide/identity.html
-
-![agentcore_policy](./img/agentcore_policy.png)
 
 ---
 

@@ -1,8 +1,8 @@
-# AIP Optimization: Token
+# AIP Optimization
 
 [Back](../index.md)
 
-- [AIP Optimization: Token](#aip-optimization-token)
+- [AIP Optimization](#aip-optimization)
   - [Token Efficiency](#token-efficiency)
     - [Common Token Efficiency Techniques](#common-token-efficiency-techniques)
     - [with CloudWatch Monitors](#with-cloudwatch-monitors)
@@ -91,7 +91,7 @@
 
 - You can use tools like `Amazon Bedrock Evaluations` to measure `Foundation Model` performance against your prompt dataset
   - This can use **human** or **LLM judges**, or just **predefined metrics**
-  - The compare feature in Evaluations lets you **visualize** the performance of different models with your prompts
+  - The compare feature in `Evaluations` lets you **visualize** the performance of different models with your prompts
 - Pair that with token counting to **estimate costs** (or track actual costs)
 - Now you can make informed tradeoffs…
 
@@ -144,7 +144,7 @@
 - Make sure the **overhead** does not outweigh the **benefits**
 - Can dramatically **improve latency** for some applications.
 
-![cache](./img/cache.pngs)
+![cache](./img/cache.png)
 
 ---
 
@@ -189,7 +189,7 @@
   - `Step Functions` can also do this
 - Cache / pre-compute **predictable queries**
 - **Response streaming**
-- Latency-optimized inference for FMs
+- `Latency-optimized inference` for FMs
   - A feature of `Bedrock`
     - Specify `performanceConfig={'latency':'optimized’}` in your API calls
   - Optimizes

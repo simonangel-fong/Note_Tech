@@ -14,7 +14,7 @@
     - [Ground Truth Plus](#ground-truth-plus)
     - [Ways to generate training labels](#ways-to-generate-training-labels)
   - [`Model Monitor`(depreciated)](#model-monitordepreciated)
-  - [`SageMaker Clarify`](#sagemaker-clarify)
+  - [`SageMaker Clarify`(detect bias)](#sagemaker-clarifydetect-bias)
     - [Pre-training Bias Metrics](#pre-training-bias-metrics)
   - [Model Registry](#model-registry)
   - [ML Lineage Tracking](#ml-lineage-tracking)
@@ -141,7 +141,7 @@
   - Software agent for **edge devices**
   - Model optimized with `SageMaker Neos`
   - Collects and samples data for monitoring, labeling, retraining
-- `Asynchronous Inference` endpoints
+- `Asynchronous Inference endpoints`
 
 ---
 
@@ -158,7 +158,7 @@
 
 ---
 
-- Cross-region inference profiles
+- **Cross-region** inference profiles
   - For endpoints on `Bedrock`
 - `EC2 Auto Scaling Groups`
   - **Load balancing** in front of SageMaker AI endpoints
@@ -261,7 +261,7 @@
 
 ---
 
-## `SageMaker Clarify`
+## `SageMaker Clarify`(detect bias)
 
 - `Model Monitor` **Integrates** with `SageMaker Clarify`
   - `SageMaker Clarify` detects **potential bias**

@@ -1,8 +1,8 @@
-# AIP: DynamoDB
+# Database: DynamoDB
 
 [Back](../index.md)
 
-- [AIP: DynamoDB](#aip-dynamodb)
+- [Database: DynamoDB](#database-dynamodb)
   - [SQL vs NoSQL](#sql-vs-nosql)
     - [Traditional Architecture](#traditional-architecture)
     - [NoSQL databases](#nosql-databases)
@@ -382,7 +382,7 @@
 ---
 
 - `BatchWriteItem`
-  - Up to **25** `PutItem` and/or DeleteItem in one call
+  - Up to **25** `PutItem` and/or `DeleteItem` in one call
   - Up to **16 MB** of data written, up to **400 KB** of data per item
   - **Can’t update** items (use `UpdateItem`)
   - `UnprocessedItems` for **failed** write operations

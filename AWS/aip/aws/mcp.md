@@ -10,7 +10,7 @@
 ## Deploying your Own MCP Server
 
 - For stateless, lightweight access:
-  - `AWS Lambda`s
+  - `AWS Lambda`
 - For complex tools:
 - `Amazon ECS`
   - Or `Fargate`

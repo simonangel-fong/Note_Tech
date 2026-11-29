@@ -1,8 +1,8 @@
-# AIP: Network
+# AWS Network
 
 [Back](../index.md)
 
-- [AIP: Network](#aip-network)
+- [AWS Network](#aws-network)
   - [Amazon CloudFront](#amazon-cloudfront)
     - [Origins](#origins)
     - [CloudFront vs S3 Cross Region Replication](#cloudfront-vs-s3-cross-region-replication)
@@ -194,7 +194,7 @@
 
 - `A`: maps a hostname to `IPv4`
 - `AAAA`: maps a hostname to `IPv6`
-- `CNAME`: maps a hostname to **another hostname**
+- `CNAME`: maps a hostname to **another hostname(alias)**
   - The target is a domain name which **must have an A or AAAA record**
   - Can’t create a CNAME record for the top node of a DNS namespace (Zone Apex)
   - Example: you can’t create for example.com, but you can create for `www.example.com`

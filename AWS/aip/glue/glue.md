@@ -31,7 +31,7 @@
     - Trigger-driven, on a schedule, or on demand
     - Fully managed
   - **Serverless Architecture**:
-    - do not provision or manage virtual machines; AWS Glue automatically **scales** compute resources up or down and bills you only for the seconds your jobs run.
+    - do not provision or manage virtual machines; AWS Glue **automatically scales** compute resources up or down and bills you only for the seconds your jobs run.
 
 ---
 

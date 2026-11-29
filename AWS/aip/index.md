@@ -3,9 +3,10 @@
 [All Note](../../README.md)
 
 - [AWS Certified Generative AI Developer - Professional (AIP-C01)](#aws-certified-generative-ai-developer---professional-aip-c01)
-  - [Common services for AI application](#common-services-for-ai-application)
-  - [Monitoring](#monitoring)
-  - [Security \& Compliance](#security--compliance)
+  - [LLM Fundamental](#llm-fundamental)
+  - [AI Agent](#ai-agent)
+  - [AWS services](#aws-services)
+  - [AWS Services](#aws-services-1)
 
 ---
 
@@ -14,7 +15,7 @@
 
 ---
 
-LLM Fundamental
+## LLM Fundamental
 
 - [LLM](./fundamental/llm.md)
 - [Training](./fundamental/train.md)
@@ -24,49 +25,57 @@ LLM Fundamental
   - [Multi-agent System](./fundamental/multi_agent.md)
 - [MCP](./fundamental/mcp.md)
 - [Evaluation](./fundamental/eval.md)
+- [Data Fundamental](./data/data.md)
 
 ---
 
-[Amazone Bedrock](./bedrock/bedrock.md)
+## AI Agent
 
-- [Knowledge Bases](./bedrock/kb.md)
-- [Guardrails](./bedrock/grl.md)
-- [Flows](./bedrock/flow.md)
-- [AgentCore](./bedrock/agentcore.md)
-- [Agents Classic](./bedrock/classic.md)
-- [Strands Agents](./bedrock/strand.md)
-- [Evaluation](./bedrock/eval.md)
+- [Amazone Bedrock](./bedrock/bedrock.md)
+  - [Data Automation](./bedrock/da.md)
+  - [Knowledge Bases](./bedrock/kb.md)
+  - [Guardrails](./bedrock/grl.md)
+  - [Flows](./bedrock/flow.md)
+  - [AgentCore](./bedrock/agentcore.md)
+  - [Agents Classic](./bedrock/classic.md)
+  - [Strands Agents](./bedrock/strand.md)
+  - [Evaluation](./bedrock/eval.md)
+  - [Bedrock Agents Classic](./bedrock/classic.md)
 
-[MCP in AWS](./aws/mcp.md)
-[Amazon Q Business](./q_business/q_business.md)
-[Amazon Quick](./quick/quick.md)
-[SageMaker AI](./sagemaker/sagemaker.md)
-
-Optimization
-
-- [Token](./opt/token.md)
-
-- [Bedrock Agents Classic](./qa/classic.md)
+- [Optimization](./opt/opt.md)
 
 ---
 
----
-
-- Managing Data for Generative AI
-  - [Data Fundamental](./data/data.md)
-  - [Bedrock Data Automation](./bedrock/da.md)
+- [Opensearch](./opensearch/opensearch.md)
+- [SageMaker AI](./sagemaker/sagemaker.md)
   - [SageMaker Data Wrangler](./sagemaker/dw.md)
-  - [Glue](./glue/glue.md)
-  - [Transcribe](./transcribe/transcribe.md)
-  - [Opensearch](./opensearch/opensearch.md)
+- [MCP in AWS](./aws/mcp.md)
+- [Amazon Q Business](./q_business/q_business.md)
+- [Amazon Quick](./quick/quick.md)
+- [Transcribe](./transcribe/transcribe.md)
+
+---
+
+## AWS services
+
+- [Network](./network/network.md)
+  - [VPC](./vpc/vpc.md)
+
+- [Compute](./compute/compute.md)
+
+- [Glue](./glue/glue.md)
+
+- [Storage](./storage/storage.md)
   - [S3](./s3/s3.md)
-    - [S3 Vector](./s3/s3_vector.md)
+  - [S3 Vector](./s3/s3_vector.md)
+
+- [Database](./database/database.md)
   - [RDS](./rds/rds.md)
   - [DynamoDB](./dynamodb/dynamodb.md)
 
 ---
 
-## Common services for AI application
+## AWS Services
 
 - [Lambda](./lambda/lambda.md)
 - [API Gateway](./api_gtw/api_gtw.md)
@@ -86,7 +95,7 @@ Optimization
 
 ---
 
-## Monitoring
+Monitoring
 
 - [CloudWatch](./cloudwatch/cloudwatch.md)
 - [CloudTrail](./cloudtrail/cloudtrail.md)
@@ -97,7 +106,7 @@ Optimization
 
 ---
 
-## Security & Compliance
+Security & Compliance
 
 [Security](./security/security.md)
 
@@ -113,8 +122,6 @@ Optimization
 
 Core services
 
-- [VPC](./vpc/vpc.md)
-
 Analytics
 
 - [Athena](./athena/athena.md)
@@ -123,15 +130,12 @@ Analytics
 - [Kinesis](./kinesis/kinesis.md)
 - [MSK](./msk/msk.md)
 
-[Compute](./compute/compute.md)
-[Database](./database/database.md)
+
 
 [Developer Tools](./dev_tool/dev_tool.md)
 [Machine Learning](./ml/ml.md)
 [Cost](./cost/cost.md)
 [Data Transfer](./data_transfer/data_transfer.md)
-[Network](./network/network.md)
-[Storage](./storage/storage.md)
 
 ---
 
