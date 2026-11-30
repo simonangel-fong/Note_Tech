@@ -1,8 +1,8 @@
-# AIP: AppFlow
+# AWS: AppFlow
 
 [Back](../index.md)
 
-- [AIP: AppFlow](#aip-appflow)
+- [AWS: AppFlow](#aws-appflow)
   - [AppFlow](#appflow)
 
 ---

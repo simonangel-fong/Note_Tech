@@ -1,8 +1,8 @@
-# AIP: Data Transfer
+# AWS: Data Transfer
 
 [Back](../index.md)
 
-- [AIP: Data Transfer](#aip-data-transfer)
+- [AWS: Data Transfer](#aws-data-transfer)
   - [AWS DataSync](#aws-datasync)
   - [AWS Transfer Family](#aws-transfer-family)
   - [DataSync vs Transfer Family](#datasync-vs-transfer-family)

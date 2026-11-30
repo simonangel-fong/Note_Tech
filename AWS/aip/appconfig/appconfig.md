@@ -1,8 +1,8 @@
-# AIP: AppConfig
+# AWS: AppConfig
 
 [Back](../index.md)
 
-- [AIP: AppConfig](#aip-appconfig)
+- [AWS: AppConfig](#aws-appconfig)
   - [AppConfig](#appconfig)
   - [GenAI](#genai)
 
@@ -26,7 +26,7 @@
 
 ## GenAI
 
-- This is a possible solution for **dynamic FM selection** **(common for examt)**
+- This is a possible solution for **dynamic FM selection** **(common for exam)**
 - **No code changes** required to switch models
   - Use feature flags and configuration profiles
 - **Configuration** may be stored in `S3`

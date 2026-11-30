@@ -1,4 +1,4 @@
-# AIP: MLFlow
+# Machine learning: MLFlow
 
 [Back](../index.md)
 

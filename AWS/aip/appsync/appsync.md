@@ -1,8 +1,8 @@
-# AIP: AppSync
+# AWS: AppSync
 
 [Back](../index.md)
 
-- [AIP: AppSync](#aip-appsync)
+- [AWS: AppSync](#aws-appsync)
   - [AppSync](#appsync)
 
 ---

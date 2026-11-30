@@ -1,12 +1,12 @@
-# AIP: Lambda
+# Computer: Lambda
 
 [Back](../index.md)
 
-- [AIP: Lambda](#aip-lambda)
+- [Computer: Lambda](#computer-lambda)
   - [Lambda](#lambda)
     - [Server vs serverless](#server-vs-serverless)
   - [integration with AI application](#integration-with-ai-application)
-    - [withs Kinesis (popular in exame)](#withs-kinesis-popular-in-exame)
+    - [withs Kinesis (popular in exam)](#withs-kinesis-popular-in-exam)
     - [with Bedrock / GenAI](#with-bedrock--genai)
 
 ---
@@ -73,7 +73,7 @@
 
 ![use_data_pipeline](./img/use_data_pipeline.png)
 
-- with Redshift(data warehouse service)
+- with `Redshift`(data warehouse service)
   - Best practice for **loading data** into `Redshift` is the `COPY` command
   - But, you can use `Lambda` if you need to respond to new data that shows up at any time
   - Can use `DynamoDB` to keep track of what’s been loaded
@@ -83,7 +83,7 @@
 
 ---
 
-### withs Kinesis (popular in exame)
+### withs Kinesis (popular in exam)
 
 - **NOTE: `Lambda` is **polling** the data from `Kinesis`, not `Kinesis` pushing.**
 
@@ -112,6 +112,6 @@
 - Custom **aggregation logic**
   - From **multiple models** (weighted averaging?), or models that **vote**
 
-![use_redshift](./img/use_redshift.png)
+![use_redshift](./img/use_bedrock.png)
 
 ---

@@ -1,9 +1,18 @@
-# AIP: CodePipeline
+# AWS: CodePipeline
 
 [Back](../index.md)
 
-- [AIP: AppConfig](#aip-appconfig)
-  - [AppConfig](#appconfig)
+- [AWS: CodePipeline](#aws-codepipeline)
+  - [CodePipeline](#codepipeline)
+    - [Troubleshooting](#troubleshooting)
+  - [CodeBuild](#codebuild)
+    - [How it Works](#how-it-works)
+    - [buildspec.yml](#buildspecyml)
+  - [CodeDeploy](#codedeploy)
+    - [EC2/On-premises Platform](#ec2on-premises-platform)
+      - [CodeDeploy Agent](#codedeploy-agent)
+    - [Lambda Platform](#lambda-platform)
+    - [ECS Platform](#ecs-platform)
 
 ---
 
@@ -34,7 +43,7 @@
   - Each pipeline stage can create artifacts
   - Artifacts **stored in an S3 bucket** and passed on to the next stage
 
-![artifacts](./iartifactsmg/.png)
+![artifacts](./img/artifacts.png)
 
 ---
 

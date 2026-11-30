@@ -1,8 +1,8 @@
-# AIP: QuickSight
+# AWS: QuickSight
 
 [Back](../index.md)
 
-- [AIP: QuickSight](#aip-quicksight)
+- [AWS: QuickSight](#aws-quicksight)
   - [QuickSight](#quicksight)
     - [Data Sources](#data-sources)
     - [SPICE engine](#spice-engine)

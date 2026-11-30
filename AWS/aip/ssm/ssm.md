@@ -1,8 +1,8 @@
-# AIP: AWS Systems Manager
+# AWS: AWS Systems Manager
 
 [Back](../index.md)
 
-- [AIP: AWS Systems Manager](#aip-aws-systems-manager)
+- [AWS: AWS Systems Manager](#aws-aws-systems-manager)
   - [AWS Systems Manager](#aws-systems-manager)
     - [How Systems Manager works](#how-systems-manager-works)
   - [SSM Session Manager](#ssm-session-manager)

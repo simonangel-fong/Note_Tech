@@ -1,13 +1,13 @@
-# AIP: API Gateway
+# AWS: API Gateway
 
 [Back](../index.md)
 
-- [AIP: Lambda](#aip-lambda)
-  - [Lambda](#lambda)
-    - [Server vs serverless](#server-vs-serverless)
-  - [integration with AI application](#integration-with-ai-application)
-    - [withs Kinesis (popular in exame)](#withs-kinesis-popular-in-exame)
-    - [with Bedrock / GenAI](#with-bedrock--genai)
+- [AWS: API Gateway](#aws-api-gateway)
+  - [API Gateway](#api-gateway)
+    - [Integrations High Level](#integrations-high-level)
+    - [Endpoint Types](#endpoint-types)
+    - [Security](#security)
+  - [with GenAI](#with-genai)
 
 ---
 
@@ -73,7 +73,7 @@
   - `Cognito` (identity for **external** users – example mobile users)
   - `Custom Authorizer` (your **own logic**)
 - `Custom Domain Name HTTPS` **security** through integration with `AWS Certificate Manager (ACM)`
-  - If using `Edge-Optimized` endpoint, then the certificate must** be** in `useast-1`
+  - If using `Edge-Optimized` endpoint, then the certificate **must be** in `useast-1`
   - If using `Regional` endpoint, the certificate must be in the API Gateway region
   - Must setup `CNAME` or `A-alias` record in `Route 53`
 

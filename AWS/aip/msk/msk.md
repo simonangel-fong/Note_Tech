@@ -1,8 +1,8 @@
-# AIP: MSK
+# AWS: MSK
 
 [Back](../index.md)
 
-- [AIP: MSK](#aip-msk)
+- [AWS: MSK](#aws-msk)
   - [MSK](#msk)
   - [vs. Kinesis Data Streams](#vs-kinesis-data-streams)
   - [MSK Consumers](#msk-consumers)

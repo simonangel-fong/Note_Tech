@@ -1,8 +1,8 @@
-# AIP: Athena
+# AWS: Athena
 
 [Back](../index.md)
 
-- [AIP: Athena](#aip-athena)
+- [AWS: Athena](#aws-athena)
   - [Athena](#athena)
 
 ---

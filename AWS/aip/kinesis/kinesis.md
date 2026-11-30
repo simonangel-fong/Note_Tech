@@ -1,8 +1,8 @@
-# AIP: Kinesis
+# AWS: Kinesis
 
 [Back](../index.md)
 
-- [AIP: Kinesis](#aip-kinesis)
+- [AWS: Kinesis](#aws-kinesis)
   - [Kinesis](#kinesis)
   - [Kinesis Data Streams](#kinesis-data-streams)
     - [Capacity Modes](#capacity-modes)

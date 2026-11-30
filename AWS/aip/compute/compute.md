@@ -1,8 +1,8 @@
-# AIP: Compute - EC2, ECS, EKS
+# Compute - EC2, ECS, EKS
 
 [Back](../index.md)
 
-- [AIP: Compute - EC2, ECS, EKS](#aip-compute---ec2-ecs-eks)
+- [Compute - EC2, ECS, EKS](#compute---ec2-ecs-eks)
   - [Amazon EC2](#amazon-ec2)
     - [EC2 sizing \& configuration options](#ec2-sizing--configuration-options)
     - [User Data](#user-data)

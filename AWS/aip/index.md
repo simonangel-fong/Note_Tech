@@ -5,8 +5,8 @@
 - [AWS Certified Generative AI Developer - Professional (AIP-C01)](#aws-certified-generative-ai-developer---professional-aip-c01)
   - [LLM Fundamental](#llm-fundamental)
   - [AI Agent](#ai-agent)
+  - [AI \& ML Services](#ai--ml-services)
   - [AWS services](#aws-services)
-  - [AWS Services](#aws-services-1)
 
 ---
 
@@ -46,13 +46,25 @@
 
 ---
 
-- [Opensearch](./opensearch/opensearch.md)
+- Supporting services
+  - [Opensearch](./opensearch/opensearch.md)
+  - [MCP in AWS](./aws/mcp.md)
+  - [Amazon Q Business](./q_business/q_business.md)
+  - [Amazon Quick](./quick/quick.md)
+
+---
+
+- [GenAI Architectural Decisions](./decision/decision.md)
+
+---
+
+## AI & ML Services
+
 - [SageMaker AI](./sagemaker/sagemaker.md)
   - [SageMaker Data Wrangler](./sagemaker/dw.md)
-- [MCP in AWS](./aws/mcp.md)
-- [Amazon Q Business](./q_business/q_business.md)
-- [Amazon Quick](./quick/quick.md)
-- [Transcribe](./transcribe/transcribe.md)
+- [Machine Learning](./ml/ml.md)
+- [MLFlow](./mlflow/mlflow.md)
+- [Transcribe (speech-text)](./transcribe/transcribe.md)
 
 ---
 
@@ -60,10 +72,12 @@
 
 - [Network](./network/network.md)
   - [VPC](./vpc/vpc.md)
+  - [API Gateway](./api_gtw/api_gtw.md)
+  - [AppSync(GraphQL)](./appsync/appsync.md)
 
 - [Compute](./compute/compute.md)
-
-- [Glue](./glue/glue.md)
+  - [Lambda](./lambda/lambda.md)
+  - [Auto Scaling](./scale/scale.md)
 
 - [Storage](./storage/storage.md)
   - [S3](./s3/s3.md)
@@ -73,70 +87,52 @@
   - [RDS](./rds/rds.md)
   - [DynamoDB](./dynamodb/dynamodb.md)
 
----
+- Data procesing
+  - [Athena (analyze, SQL, with S3)](./athena/athena.md)
+  - [Glue (ETL)](./glue/glue.md)
+  - [DataSync (Onprem-AWS;AWS-AWS), Transfer Family (FTP)](./data_transfer/data_transfer.md)
+  - [AppFlow (SaaS<->AWS)](./appflow/appflow.md)
+  - [Kinesis (real-time streaming)](./kinesis/kinesis.md)
+  - [MSK (Kafka, real-time streaming)](./msk/msk.md)
+  - [EMR (big data, spark, MapReduce)](./emr/emr.md)
+  - [Lake Formation (Data lake)](./lake_formation/lake_formation.md)
+  - [QuickSight (BI, visualize)](./quicksight/quicksight.md)
 
-## AWS Services
+- Devops services
+  - [AppConfig](./appconfig/appconfig.md)
+  - [CodePipeline, CodeBuild, CodeDeploy](./codepipeline/codepipeline.md)
+  - [Amplify(full stack web/mobile app)](./amplify/amplify.md)
+  - [CDK, CLI, SDK, CloudFormation, CodeArtifact](./dev_tool/dev_tool.md)
 
-- [Lambda](./lambda/lambda.md)
-- [API Gateway](./api_gtw/api_gtw.md)
-- [AppConfig](./appconfig/appconfig.md)
-- [Step Functions](./step_func/step_func.md)
-- [CodePipeline](./codepipeline/codepipeline.md)
-- [MLFlow](./mlflow/mlflow.md)
-- [AppSync](./appsync/appsync.md)
-- [AppFlow](./appflow/appflow.md)
-- [Outposts](./outposts/outposts.md)
-- [WaveLength](./waveLength/waveLength.md)
-- [Amplify](./amplify/amplify.md)
-- [EventBridge](./eventbridge/eventbridge.md)
-- [SQS](./sqs/sqs.md)
-- [SNS](./sns/sns.md)
-- [Auto Scaling](./scale/scale.md)
+- Event-driven
+  - [EventBridge (event broker; cron)](./eventbridge/eventbridge.md)
+  - [SQS (message queues)](./sqs/sqs.md)
+  - [SNS (boardcast, fan-out, pub/sub)](./sns/sns.md)
 
----
+- Monitoring
+  - [CloudWatch (metric, log, alarm)](./cloudwatch/cloudwatch.md)
+  - [CloudTrail (audit)](./cloudtrail/cloudtrail.md)
+  - [X-Ray (distribute app tracing; code+daemon)](./x_ray/x_ray.md)
+  - [Amazon Managed Grafana (Grafana)](./amg/amg.md)
+  - [Systems Manager (EC2+onprem, SSM agent; session mngr; param store)](./ssm/ssm.md)
 
-Monitoring
+- [Security](./security/security.md)
+  - [IAM](./iam/iam.md)
+  - [Control Tower (automate account)](./control_tower/control_tower.md)
+  - [KMS](./kms/kms.md)
+  - [Macie (ML, sensitive data, PII)](./macie/macie.md)
+  - [Secrets Manager](./secret_mgr/secret_mgr.md)
+  - [Cognito (user pool; identity pool(fed))](./cognito/cognito.md)
+  - [Web Application Firewall (layer 7(http(s)))](./waf/waf.md)
 
-- [CloudWatch](./cloudwatch/cloudwatch.md)
-- [CloudTrail](./cloudtrail/cloudtrail.md)
-- [X-Ray](./x_ray/x_ray.md)
-- [Lake Formation](./lake_formation/lake_formation.md)
-- [Amazon Managed Grafana](./amg/amg.md)
-- [Systems Manager](./ssm/ssm.md)
-
----
-
-Security & Compliance
-
-[Security](./security/security.md)
-
-- [IAM](./iam/iam.md)
-- [Control Tower](./control_tower/control_tower.md)
-- [KMS](./kms/kms.md)
-- [Macie](./macie/macie.md)
-- [Secrets Manager](./secret_mgr/secret_mgr.md)
-- [Cognito](./cognito/cognito.md)
-- [Web Application Firewall](./waf/waf.md)
+- [Cost](./cost/cost.md)
 
 ---
 
-Core services
+Other services
 
-Analytics
-
-- [Athena](./athena/athena.md)
-- [EMR](./emr/emr.md)
-- [QuickSight](./quicksight/quicksight.md)
-- [Kinesis](./kinesis/kinesis.md)
-- [MSK](./msk/msk.md)
-
-
-
-[Developer Tools](./dev_tool/dev_tool.md)
-[Machine Learning](./ml/ml.md)
-[Cost](./cost/cost.md)
-[Data Transfer](./data_transfer/data_transfer.md)
+- [Step Functions(orchestration)](./step_func/step_func.md)
+- [Outposts(hybrid, onprem)](./outposts/outposts.md)
+- [WaveLength(5G, edge-deployment)](./waveLength/waveLength.md)
 
 ---
-
-[GenAI Architectural Decisions](./decision/decision.md)

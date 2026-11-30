@@ -1,8 +1,8 @@
-# AIP: Cloud Development Kit
+# AWS: Cloud Development Kit
 
 [Back](../index.md)
 
-- [AIP: Cloud Development Kit](#aip-cloud-development-kit)
+- [AWS: Cloud Development Kit](#aws-cloud-development-kit)
   - [Cloud Development Kit](#cloud-development-kit)
     - [Construct](#construct)
     - [CDK vs SAM](#cdk-vs-sam)

@@ -1,8 +1,8 @@
-# AIP: EventBridge
+# AWS: EventBridge
 
 [Back](../index.md)
 
-- [AIP: EventBridge](#aip-eventbridge)
+- [AWS: EventBridge](#aws-eventbridge)
   - [EventBridge](#eventbridge)
     - [Core Components](#core-components)
     - [Common use cases](#common-use-cases)

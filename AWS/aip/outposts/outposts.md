@@ -1,4 +1,4 @@
-# AIP: Outposts
+# AWS: Outposts
 
 [Back](../index.md)
 

@@ -1,15 +1,15 @@
-# AIP: Machine Learning
+# AWS: Machine Learning
 
 [Back](../index.md)
 
-- [AIP: Machine Learning](#aip-machine-learning)
+- [AWS: Machine Learning](#aws-machine-learning)
   - [Amazon Augmented AI (A2I)](#amazon-augmented-ai-a2i)
-  - [Amazon Kendra](#amazon-kendra)
-  - [Amazon Lex](#amazon-lex)
-  - [Amazon Rekognition](#amazon-rekognition)
+  - [Amazon Kendra (document search, data sources)](#amazon-kendra-document-search-data-sources)
+  - [Amazon Lex (chatbot, voice+text)](#amazon-lex-chatbot-voicetext)
+  - [Amazon Rekognition (image/video)](#amazon-rekognition-imagevideo)
     - [Custom Labels](#custom-labels)
     - [Content Moderation](#content-moderation)
-  - [Amazon Textract](#amazon-textract)
+  - [Amazon Textract (extract from image)](#amazon-textract-extract-from-image)
 
 ---
 
@@ -25,7 +25,7 @@
 
 ---
 
-## Amazon Kendra
+## Amazon Kendra (document search, data sources)
 
 - Fully managed **document search service** powered by **Machine Learning**
 - **Extract answers** from within a document (text, pdf, HTML, PowerPoint, MS Word, FAQs…)
@@ -37,7 +37,7 @@
 
 ---
 
-## Amazon Lex
+## Amazon Lex (chatbot, voice+text)
 
 - **Build chatbots** quickly for your applications using **voice and text**
   - Example: a chatbot that allows your customers to order pizzas or book a hotel
@@ -48,7 +48,7 @@
 
 ---
 
-## Amazon Rekognition
+## Amazon Rekognition (image/video)
 
 - Find objects, people, text, scenes in **images and videos** using ML
 - **Facial analysis** and **facial search** to do user verification, people counting
@@ -97,7 +97,7 @@
 
 ---
 
-## Amazon Textract
+## Amazon Textract (extract from image)
 
 - **Automatically extracts** text, handwriting, and data from any **scanned documents** using AI and ML
 - Extract data **from forms and tables**

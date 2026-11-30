@@ -1,9 +1,12 @@
-# AIP: Step Functions
+# AWS: Step Functions
 
 [Back](../index.md)
 
-- [AIP: AppConfig](#aip-appconfig)
-  - [AppConfig](#appconfig)
+- [AWS: Step Functions](#aws-step-functions)
+  - [Step Functions](#step-functions)
+    - [Types of states](#types-of-states)
+    - [Circuit Breakers pattern](#circuit-breakers-pattern)
+  - [With GenAI](#with-genai)
 
 ---
 

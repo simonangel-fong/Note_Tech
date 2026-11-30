@@ -1,8 +1,8 @@
-# AIP: EMR
+# AWS: EMR
 
 [Back](../index.md)
 
-- [AIP: EMR](#aip-emr)
+- [AWS: EMR](#aws-emr)
   - [EMR](#emr)
     - [EMR Cluster](#emr-cluster)
     - [Usage](#usage)

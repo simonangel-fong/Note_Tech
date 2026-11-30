@@ -1,8 +1,8 @@
-# AIP: WaveLength
+# AWS: WaveLength
 
 [Back](../index.md)
 
-- [AIP: WaveLength](#aip-wavelength)
+- [AWS: WaveLength](#aws-wavelength)
   - [WaveLength](#wavelength)
     - [GenAI](#genai)
 

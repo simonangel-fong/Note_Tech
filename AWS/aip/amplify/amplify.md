@@ -1,8 +1,8 @@
-# AIP: Amplify
+# AWS: Amplify
 
 [Back](../index.md)
 
-- [AIP: Amplify](#aip-amplify)
+- [AWS: Amplify](#aws-amplify)
   - [Amplify](#amplify)
 
 ---

@@ -1,8 +1,8 @@
-# AIP: SNS
+# AWS: SNS
 
 [Back](../index.md)
 
-- [AIP: SNS](#aip-sns)
+- [AWS: SNS](#aws-sns)
   - [SNS](#sns)
     - [How It Works](#how-it-works)
     - [Use Cases](#use-cases)

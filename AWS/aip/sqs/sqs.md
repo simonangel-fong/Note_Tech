@@ -1,8 +1,8 @@
-# AIP: SQS
+# AWS: SQS
 
 [Back](../index.md)
 
-- [AIP: SQS](#aip-sqs)
+- [AWS: SQS](#aws-sqs)
   - [SQS](#sqs)
     - [Security](#security)
     - [Queue](#queue)
@@ -43,7 +43,7 @@
 ### Queue
 
 - `queue`
-  - a t**emporary holding buffer** where application components send, store, and receive **messages asynchronously**.
+  - a **temporary holding buffer** where application components send, store, and receive **messages asynchronously**.
 
 - It acts like a digital waiting line between different parts of a software system:
   - `Producers (senders)`:
